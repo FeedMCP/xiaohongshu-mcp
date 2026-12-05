@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "feedmcp": {
+      "command": "npx",
+      "args": ["-y", "@feedmcp/mcp"],
+      "env": {
+        "FEEDMCP_API_KEY": "fmk_live_your_api_key"
+      }
+    }
+  }
+}
